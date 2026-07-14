@@ -17,7 +17,7 @@
 
 - 🔍 **QA** na **Fácil Sistemas LTDA** — Remoto
 - 📍 Minas Gerais, Brasil
-- 🤖 Criação, refatoração e manutenção de **automações** com **AutoIt3**
+- 🤖 Criação, refatoração e manutenção de **automações** com **AutoIt3** e **Playwright**
 - 🐍 Especialista em **Python** — desktop apps, exportação de dados e integrações com ERPs
 - 🗄️ Experiência com bancos de dados **Firebird**, **MySQL** e ferramentas como **IBExpert**
 - 🌐 Desenvolvimento **PHP** e soluções web
