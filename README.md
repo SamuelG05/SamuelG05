@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=E44F9C&center=true&vCenter=true&width=650&lines=Ol%C3%A1%2C+eu+sou+Samuel+Goncalves!+%F0%9F%91%8B;Desenvolvedor+Python+%26+PHP;QA+na+Facil+Sistemas+LTDA;Automacao+%7C+Dados+%7C+Qualidade)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=E44F9C&center=true&vCenter=true&width=650&lines=Ol%C3%A1%2C+eu+sou+Samuel+Goncalves!+%F0%9F%91%8B;Desenvolvedor+Python+%26+PHP;QA+na+Fácil+Sistemas+LTDA;Automação+%7C+Dados+%7C+Qualidade)](https://git.io/typing-svg)
 
 <br/>
 
